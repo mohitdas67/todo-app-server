@@ -26,3 +26,4 @@ export interface HashRequest {
     password: string,
     salt: number,
 }
+}
